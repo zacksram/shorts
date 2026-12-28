@@ -6,9 +6,9 @@
   "title": "Same jump, 5 planets: can you beat the gravity obby?",
   "voice": "am_puck",
   "file": "videos/2026-12-28-gravity-obby.mp4",
-  "privacy": "private",
+  "privacy": "public",
   "uploaded": true,
-  "approved": false,
+  "approved": true,
   "video_id": "H00Bt8zI1nI"
  }
 ]
