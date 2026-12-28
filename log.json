@@ -20,6 +20,7 @@
   "file": "videos/2026-12-28-solid-vs-hollow-race.mp4",
   "privacy": "private",
   "uploaded": false,
-  "approved": false
+  "approved": false,
+  "upload_error": "429 Too Many Requests, tried twice 10 minutes apart on 2026-12-28; not uploaded"
  }
 ]
