@@ -31,7 +31,8 @@
   "voice": "af_heart",
   "file": "videos/2027-01-01-friction-fade-obby.mp4",
   "privacy": "private",
-  "uploaded": false,
-  "approved": false
+  "uploaded": true,
+  "approved": false,
+  "video_id": "OkrM--rUBuw"
  }
 ]
