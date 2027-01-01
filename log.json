@@ -19,9 +19,10 @@
   "voice": "af_bella",
   "file": "videos/2026-12-28-solid-vs-hollow-race.mp4",
   "privacy": "private",
-  "uploaded": false,
+  "uploaded": true,
   "approved": false,
-  "upload_error": "429 Too Many Requests, tried twice 10 minutes apart on 2026-12-28; not uploaded"
+  "upload_error": "429 Too Many Requests, tried twice 10 minutes apart on 2026-12-28; uploaded on 2027-01-01",
+  "video_id": "77riNMzSWEc"
  },
  {
   "date": "2027-01-01",
