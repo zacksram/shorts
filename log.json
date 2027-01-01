@@ -22,5 +22,16 @@
   "uploaded": false,
   "approved": false,
   "upload_error": "429 Too Many Requests, tried twice 10 minutes apart on 2026-12-28; not uploaded"
+ },
+ {
+  "date": "2027-01-01",
+  "style": "robot obby",
+  "idea": "friction fades each level: rubber, wood, soapy tile, ice, zero friction; throw a crate to stop",
+  "title": "Can you stop before the edge? The floor gets slipperier every level! #shorts #physics",
+  "voice": "af_heart",
+  "file": "videos/2027-01-01-friction-fade-obby.mp4",
+  "privacy": "private",
+  "uploaded": false,
+  "approved": false
  }
 ]
